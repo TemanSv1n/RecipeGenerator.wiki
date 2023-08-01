@@ -38,7 +38,7 @@ But there is official **Create** [repo](https://github.com/Creators-of-Create/Cr
 
 Also you can analyse the [**functions_scripts/gencore/json_data/recipes**](https://github.com/TemanSv1n/RecipeGenerator/tree/main/functions_scripts/gencore/json_data/recipes). Each .json file has got its limitations list (More details in **For devs** page [isn't ready yet]). 
 
-But if you think that something isn't correct, you can manually change the file. Please report bugs in the **Issues**.
+But if you think that something isn't correct, you can manually change the file. Please report bugs in the **Issues** with _.json incorrect_ tag.
 
 **Which recipe templates are available?**
 Go into the [**functions_scripts/gencore/json_data/recipes**](https://github.com/TemanSv1n/RecipeGenerator/tree/main/functions_scripts/gencore/json_data/recipes) directory and check...
